@@ -1,0 +1,4 @@
+{"id":"piloto-01","resposta":{"model":"jev-1.14.0","answers":{"veracidade":{"type":"choice","choice":"verdadeira","confidence":1.0,"probabilities":{"falsa":0.0,"verdadeira":1.0}}},"usage":{"input_tokens":416,"output_tokens":38}}}
+{"id":"piloto-02","resposta":{"model":"jev-1.14.0","answers":{"veracidade":{"type":"choice","choice":"falsa","confidence":1.0,"probabilities":{"falsa":1.0,"verdadeira":0.0}}},"usage":{"input_tokens":415,"output_tokens":37}}}
+{"id":"piloto-03","resposta":{"model":"jev-1.14.0","answers":{"veracidade":{"type":"choice","choice":"verdadeira","confidence":0.9,"probabilities":{"falsa":0.05,"verdadeira":0.95}}},"usage":{"input_tokens":418,"output_tokens":38}}}
+{"id":"piloto-04","resposta":{"model":"jev-1.14.0","answers":{"veracidade":{"type":"choice","choice":"falsa","confidence":1.0,"probabilities":{"falsa":1.0,"verdadeira":0.0}}},"usage":{"input_tokens":418,"output_tokens":37}}}

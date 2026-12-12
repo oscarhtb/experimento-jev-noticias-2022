@@ -1,0 +1,47 @@
+{
+  "modelo": "jev-1.14.0",
+  "sha256_corpus": {
+    "jev_entrada.jsonl": "48a09a3ceae2c2be0e1fa081886ed42c099df844f3cf6c2a13514990413f4df2",
+    "jev_gabarito.jsonl": "8a44978a5a8daf054b9ac5a4debbb3a3a901ad415fd3b7f053f47df748427899"
+  },
+  "metricas": {
+    "n": 1000,
+    "acertos": 833,
+    "erros": 167,
+    "acuracia": 0.833,
+    "f1_macro": 0.8328393586236373,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 401,
+        "verdadeira": 99
+      },
+      "verdadeira": {
+        "falsa": 68,
+        "verdadeira": 432
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.136,
+    "taxa_falsos_negativos": 0.198,
+    "roc_auc_classe_falsa": 0.919416,
+    "brier_classe_falsa": 0.1326595,
+    "por_classe": {
+      "falsa": {
+        "suporte": 500,
+        "precisao": 0.8550106609808102,
+        "revocacao": 0.802,
+        "f1": 0.8276573787409701
+      },
+      "verdadeira": {
+        "suporte": 500,
+        "precisao": 0.8135593220338984,
+        "revocacao": 0.864,
+        "f1": 0.8380213385063046
+      }
+    }
+  },
+  "piloto": {
+    "n": 4,
+    "acertos": 4
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "modelo": "vzani/portuguese-fake-news-classifier-bertimbau-fake-br",
+  "slug": "bertimbau-base-fake-br",
+  "sha256_corpus": {
+    "jev_entrada.jsonl": "48a09a3ceae2c2be0e1fa081886ed42c099df844f3cf6c2a13514990413f4df2",
+    "jev_gabarito.jsonl": "8a44978a5a8daf054b9ac5a4debbb3a3a901ad415fd3b7f053f47df748427899"
+  },
+  "metricas": {
+    "n": 1000,
+    "acertos": 649,
+    "erros": 351,
+    "acuracia": 0.649,
+    "f1_macro": 0.6386803494609543,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 240,
+        "verdadeira": 260
+      },
+      "verdadeira": {
+        "falsa": 91,
+        "verdadeira": 409
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.182,
+    "taxa_falsos_negativos": 0.52,
+    "roc_auc_classe_falsa": 0.71422,
+    "brier_classe_falsa": 0.27664906940275596,
+    "por_classe": {
+      "falsa": {
+        "suporte": 500,
+        "precisao": 0.7250755287009063,
+        "revocacao": 0.48,
+        "f1": 0.5776173285198555
+      },
+      "verdadeira": {
+        "suporte": 500,
+        "precisao": 0.6113602391629297,
+        "revocacao": 0.818,
+        "f1": 0.699743370402053
+      }
+    }
+  },
+  "subconjunto_sem_fakerecogna_2": {
+    "n": 882,
+    "acertos": 570,
+    "erros": 312,
+    "acuracia": 0.6462585034013606,
+    "f1_macro": 0.6348349496011083,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 207,
+        "verdadeira": 234
+      },
+      "verdadeira": {
+        "falsa": 78,
+        "verdadeira": 363
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.17687074829931973,
+    "taxa_falsos_negativos": 0.5306122448979592,
+    "roc_auc_classe_falsa": 0.7127122958026748,
+    "brier_classe_falsa": 0.27930406660657253,
+    "por_classe": {
+      "falsa": {
+        "suporte": 441,
+        "precisao": 0.7263157894736842,
+        "revocacao": 0.46938775510204084,
+        "f1": 0.5702479338842975
+      },
+      "verdadeira": {
+        "suporte": 441,
+        "precisao": 0.6080402010050251,
+        "revocacao": 0.8231292517006803,
+        "f1": 0.699421965317919
+      }
+    }
+  },
+  "subconjunto_urnas_e_integridade": {
+    "n": 213,
+    "acertos": 118,
+    "erros": 95,
+    "acuracia": 0.5539906103286385,
+    "f1_macro": 0.5359477124183007,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 38,
+        "verdadeira": 89
+      },
+      "verdadeira": {
+        "falsa": 6,
+        "verdadeira": 80
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.06976744186046512,
+    "taxa_falsos_negativos": 0.7007874015748031,
+    "roc_auc_classe_falsa": 0.7426295550265519,
+    "brier_classe_falsa": 0.36640735790243667,
+    "por_classe": {
+      "falsa": {
+        "suporte": 127,
+        "precisao": 0.8636363636363636,
+        "revocacao": 0.2992125984251969,
+        "f1": 0.44444444444444453
+      },
+      "verdadeira": {
+        "suporte": 86,
+        "precisao": 0.47337278106508873,
+        "revocacao": 0.9302325581395349,
+        "f1": 0.6274509803921569
+      }
+    }
+  },
+  "comparacao_jev": {
+    "n": 1000,
+    "ambos_corretos": 549,
+    "baseline_certo_modelo_errado": 284,
+    "baseline_errado_modelo_certo": 100,
+    "ambos_errados": 67,
+    "p_valor_mcnemar": 1.5787935452096573e-21,
+    "concordancia_bruta": 0.616,
+    "kappa_cohen": 0.21556130265851178
+  },
+  "metadados": {
+    "tipo": "sequence_classification",
+    "grupo": "1. BERTimbau",
+    "descricao": "BERTimbau Base treinado no Fake.Br (2016-2018)",
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label_falsa_idx": 0,
+    "max_length": 128,
+    "sanity_probs_falsa": [
+      0.050378,
+      0.482256,
+      0.612437,
+      0.210082
+    ]
+  }
+}

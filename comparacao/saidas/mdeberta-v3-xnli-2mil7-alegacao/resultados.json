@@ -1,0 +1,142 @@
+{
+  "modelo": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "slug": "mdeberta-v3-xnli-2mil7-alegacao",
+  "sha256_corpus": {
+    "jev_entrada.jsonl": "48a09a3ceae2c2be0e1fa081886ed42c099df844f3cf6c2a13514990413f4df2",
+    "jev_gabarito.jsonl": "8a44978a5a8daf054b9ac5a4debbb3a3a901ad415fd3b7f053f47df748427899"
+  },
+  "metricas": {
+    "n": 1000,
+    "acertos": 592,
+    "erros": 408,
+    "acuracia": 0.592,
+    "f1_macro": 0.5777027027027027,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 388,
+        "verdadeira": 112
+      },
+      "verdadeira": {
+        "falsa": 296,
+        "verdadeira": 204
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.592,
+    "taxa_falsos_negativos": 0.224,
+    "roc_auc_classe_falsa": 0.633518,
+    "brier_classe_falsa": 0.246517794995283,
+    "por_classe": {
+      "falsa": {
+        "suporte": 500,
+        "precisao": 0.5672514619883041,
+        "revocacao": 0.776,
+        "f1": 0.6554054054054055
+      },
+      "verdadeira": {
+        "suporte": 500,
+        "precisao": 0.6455696202531646,
+        "revocacao": 0.408,
+        "f1": 0.5
+      }
+    }
+  },
+  "subconjunto_sem_fakerecogna_2": {
+    "n": 882,
+    "acertos": 516,
+    "erros": 366,
+    "acuracia": 0.5850340136054422,
+    "f1_macro": 0.571276030599235,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 337,
+        "verdadeira": 104
+      },
+      "verdadeira": {
+        "falsa": 262,
+        "verdadeira": 179
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.5941043083900227,
+    "taxa_falsos_negativos": 0.23582766439909297,
+    "roc_auc_classe_falsa": 0.6293776769967246,
+    "brier_classe_falsa": 0.24709810251986733,
+    "por_classe": {
+      "falsa": {
+        "suporte": 441,
+        "precisao": 0.5626043405676127,
+        "revocacao": 0.764172335600907,
+        "f1": 0.6480769230769231
+      },
+      "verdadeira": {
+        "suporte": 441,
+        "precisao": 0.6325088339222615,
+        "revocacao": 0.40589569160997735,
+        "f1": 0.494475138121547
+      }
+    }
+  },
+  "subconjunto_urnas_e_integridade": {
+    "n": 213,
+    "acertos": 147,
+    "erros": 66,
+    "acuracia": 0.6901408450704225,
+    "f1_macro": 0.6435598377281948,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 112,
+        "verdadeira": 15
+      },
+      "verdadeira": {
+        "falsa": 51,
+        "verdadeira": 35
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.5930232558139535,
+    "taxa_falsos_negativos": 0.11811023622047244,
+    "roc_auc_classe_falsa": 0.749221754257462,
+    "brier_classe_falsa": 0.1994129821443756,
+    "por_classe": {
+      "falsa": {
+        "suporte": 127,
+        "precisao": 0.6871165644171779,
+        "revocacao": 0.8818897637795275,
+        "f1": 0.7724137931034483
+      },
+      "verdadeira": {
+        "suporte": 86,
+        "precisao": 0.7,
+        "revocacao": 0.4069767441860465,
+        "f1": 0.5147058823529412
+      }
+    }
+  },
+  "comparacao_jev": {
+    "n": 1000,
+    "ambos_corretos": 489,
+    "baseline_certo_modelo_errado": 344,
+    "baseline_errado_modelo_certo": 103,
+    "ambos_errados": 64,
+    "p_valor_mcnemar": 2.156599588222242e-31,
+    "concordancia_bruta": 0.553,
+    "kappa_cohen": 0.1259424960110128
+  },
+  "metadados": {
+    "tipo": "zero_shot_nli",
+    "grupo": "3. Alegações Curtas / NLI",
+    "descricao": "mDeBERTa-v3 NLI zero-shot (template de alegação curta)",
+    "candidate_labels": [
+      "uma alegação falsa ou boato",
+      "uma notícia factual verdadeira"
+    ],
+    "hypothesis_template": "Este texto curto é {}.",
+    "sanity_probs_falsa": [
+      0.449634,
+      0.456652,
+      0.798501,
+      0.485844
+    ]
+  }
+}

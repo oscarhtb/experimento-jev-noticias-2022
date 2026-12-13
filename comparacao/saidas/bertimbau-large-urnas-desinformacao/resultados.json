@@ -1,0 +1,143 @@
+{
+  "modelo": "saleonhard/bertimbau-urnas-desinformacao",
+  "slug": "bertimbau-large-urnas-desinformacao",
+  "sha256_corpus": {
+    "jev_entrada.jsonl": "48a09a3ceae2c2be0e1fa081886ed42c099df844f3cf6c2a13514990413f4df2",
+    "jev_gabarito.jsonl": "8a44978a5a8daf054b9ac5a4debbb3a3a901ad415fd3b7f053f47df748427899"
+  },
+  "metricas": {
+    "n": 1000,
+    "acertos": 661,
+    "erros": 339,
+    "acuracia": 0.661,
+    "f1_macro": 0.6408255291466374,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 212,
+        "verdadeira": 288
+      },
+      "verdadeira": {
+        "falsa": 51,
+        "verdadeira": 449
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.102,
+    "taxa_falsos_negativos": 0.576,
+    "roc_auc_classe_falsa": 0.775026,
+    "brier_classe_falsa": 0.304563875387699,
+    "por_classe": {
+      "falsa": {
+        "suporte": 500,
+        "precisao": 0.8060836501901141,
+        "revocacao": 0.424,
+        "f1": 0.5557011795543906
+      },
+      "verdadeira": {
+        "suporte": 500,
+        "precisao": 0.6092265943012212,
+        "revocacao": 0.898,
+        "f1": 0.7259498787388843
+      }
+    }
+  },
+  "subconjunto_sem_fakerecogna_2": {
+    "n": 882,
+    "acertos": 582,
+    "erros": 300,
+    "acuracia": 0.6598639455782312,
+    "f1_macro": 0.6402388618169161,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 188,
+        "verdadeira": 253
+      },
+      "verdadeira": {
+        "falsa": 47,
+        "verdadeira": 394
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.10657596371882086,
+    "taxa_falsos_negativos": 0.5736961451247166,
+    "roc_auc_classe_falsa": 0.7736745491847533,
+    "brier_classe_falsa": 0.30544792482721084,
+    "por_classe": {
+      "falsa": {
+        "suporte": 441,
+        "precisao": 0.8,
+        "revocacao": 0.42630385487528344,
+        "f1": 0.5562130177514792
+      },
+      "verdadeira": {
+        "suporte": 441,
+        "precisao": 0.6089644513137558,
+        "revocacao": 0.8934240362811792,
+        "f1": 0.7242647058823529
+      }
+    }
+  },
+  "subconjunto_urnas_e_integridade": {
+    "n": 213,
+    "acertos": 169,
+    "erros": 44,
+    "acuracia": 0.7934272300469484,
+    "f1_macro": 0.7900537634408602,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 98,
+        "verdadeira": 29
+      },
+      "verdadeira": {
+        "falsa": 15,
+        "verdadeira": 71
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.1744186046511628,
+    "taxa_falsos_negativos": 0.2283464566929134,
+    "roc_auc_classe_falsa": 0.8546969419520234,
+    "brier_classe_falsa": 0.191609161335169,
+    "por_classe": {
+      "falsa": {
+        "suporte": 127,
+        "precisao": 0.8672566371681416,
+        "revocacao": 0.7716535433070866,
+        "f1": 0.8166666666666667
+      },
+      "verdadeira": {
+        "suporte": 86,
+        "precisao": 0.71,
+        "revocacao": 0.8255813953488372,
+        "f1": 0.7634408602150538
+      }
+    }
+  },
+  "comparacao_jev": {
+    "n": 1000,
+    "ambos_corretos": 574,
+    "baseline_certo_modelo_errado": 259,
+    "baseline_errado_modelo_certo": 87,
+    "ambos_errados": 80,
+    "p_valor_mcnemar": 5.637027385803948e-21,
+    "concordancia_bruta": 0.654,
+    "kappa_cohen": 0.28704775955788725
+  },
+  "metadados": {
+    "tipo": "sequence_classification",
+    "grupo": "3. Alegações Curtas / NLI",
+    "descricao": "BERTimbau Large treinado em tweets/textos curtos sobre urnas eletrônicas (2022)",
+    "id2label": {
+      "0": "Não Desinformação",
+      "1": "Desinformação"
+    },
+    "label_falsa_idx": 1,
+    "max_length": 128,
+    "sanity_probs_falsa": [
+      0.995028,
+      0.005921,
+      0.993911,
+      0.008623
+    ]
+  }
+}

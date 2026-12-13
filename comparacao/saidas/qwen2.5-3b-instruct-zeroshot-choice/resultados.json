@@ -1,0 +1,131 @@
+{
+  "modelo": "Qwen/Qwen2.5-3B-Instruct",
+  "slug": "qwen2.5-3b-instruct-zeroshot-choice",
+  "sha256_corpus": {
+    "jev_entrada.jsonl": "48a09a3ceae2c2be0e1fa081886ed42c099df844f3cf6c2a13514990413f4df2",
+    "jev_gabarito.jsonl": "8a44978a5a8daf054b9ac5a4debbb3a3a901ad415fd3b7f053f47df748427899"
+  },
+  "metricas": {
+    "n": 1000,
+    "acertos": 695,
+    "erros": 305,
+    "acuracia": 0.695,
+    "f1_macro": 0.6708250634875923,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 483,
+        "verdadeira": 17
+      },
+      "verdadeira": {
+        "falsa": 288,
+        "verdadeira": 212
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.576,
+    "taxa_falsos_negativos": 0.034,
+    "roc_auc_classe_falsa": 0.86775,
+    "brier_classe_falsa": 0.266303146642673,
+    "por_classe": {
+      "falsa": {
+        "suporte": 500,
+        "precisao": 0.6264591439688716,
+        "revocacao": 0.966,
+        "f1": 0.7600314712824547
+      },
+      "verdadeira": {
+        "suporte": 500,
+        "precisao": 0.925764192139738,
+        "revocacao": 0.424,
+        "f1": 0.5816186556927297
+      }
+    }
+  },
+  "subconjunto_sem_fakerecogna_2": {
+    "n": 882,
+    "acertos": 613,
+    "erros": 269,
+    "acuracia": 0.6950113378684807,
+    "f1_macro": 0.6708421024884748,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 426,
+        "verdadeira": 15
+      },
+      "verdadeira": {
+        "falsa": 254,
+        "verdadeira": 187
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.5759637188208617,
+    "taxa_falsos_negativos": 0.034013605442176874,
+    "roc_auc_classe_falsa": 0.8675114792704686,
+    "brier_classe_falsa": 0.2647184058634932,
+    "por_classe": {
+      "falsa": {
+        "suporte": 441,
+        "precisao": 0.6264705882352941,
+        "revocacao": 0.9659863945578231,
+        "f1": 0.7600356824264051
+      },
+      "verdadeira": {
+        "suporte": 441,
+        "precisao": 0.9257425742574258,
+        "revocacao": 0.42403628117913833,
+        "f1": 0.5816485225505443
+      }
+    }
+  },
+  "subconjunto_urnas_e_integridade": {
+    "n": 213,
+    "acertos": 171,
+    "erros": 42,
+    "acuracia": 0.8028169014084507,
+    "f1_macro": 0.7765734265734265,
+    "matriz_confusao": {
+      "falsa": {
+        "falsa": 122,
+        "verdadeira": 5
+      },
+      "verdadeira": {
+        "falsa": 37,
+        "verdadeira": 49
+      }
+    },
+    "classe_positiva": "falsa",
+    "taxa_falsos_positivos": 0.43023255813953487,
+    "taxa_falsos_negativos": 0.03937007874015748,
+    "roc_auc_classe_falsa": 0.9307361289141183,
+    "brier_classe_falsa": 0.16450557137358215,
+    "por_classe": {
+      "falsa": {
+        "suporte": 127,
+        "precisao": 0.7672955974842768,
+        "revocacao": 0.9606299212598425,
+        "f1": 0.8531468531468532
+      },
+      "verdadeira": {
+        "suporte": 86,
+        "precisao": 0.9074074074074074,
+        "revocacao": 0.5697674418604651,
+        "f1": 0.7
+      }
+    }
+  },
+  "comparacao_jev": {
+    "n": 1000,
+    "ambos_corretos": 593,
+    "baseline_certo_modelo_errado": 240,
+    "baseline_errado_modelo_certo": 102,
+    "ambos_errados": 65,
+    "p_valor_mcnemar": 5.845075454944249e-14,
+    "concordancia_bruta": 0.658,
+    "kappa_cohen": 0.3382378551166598
+  },
+  "metadados": {
+    "tipo": "llm_choice_logprob",
+    "grupo": "4. LLM Open-Weights",
+    "descricao": "Zero-shot Choice F/V"
+  }
+}
